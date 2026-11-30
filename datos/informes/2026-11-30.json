@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-11-30",
+  "generado": "30/11/2026 a las 00:18",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8513/2026",
+      "asunto": "OPRAC 1-1326, RUNOR 1-1986. Proveedores no Financieros de Crédito. Adecuaciones.",
+      "fecha": "30/11/2026",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351049/20261130",
+      "tipo": "Actualización del texto ordenado",
+      "queCambia": "1- Sustituir la Sección 1. del texto ordenado sobre Proveedores no Financieros de Crédito por las disposiciones contenidas en el Anexo que forma parte integrante de esta comunicación. 2- Reemplazar los puntos 2.2.1., 3.1.3. y 3.2.3. del texto ordenado sobre Proveedores no Financieros de Crédito, por lo siguiente: “2.2.1. Dar cumplimiento a lo previsto en el “Régimen Informativo Contable Mensual",
+      "paraQue": "",
+      "tema": "general",
+      "comoAfecta": [
+        "No está dirigida a los PSP, pero trata materias vinculadas a la actividad de SYS.",
+        "Norma general del sistema financiero, de aplicación eventual a SYS.",
+        "No incorpora disposiciones nuevas: actualiza el texto ordenado con lo dispuesto por la comunicación A 7146."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 7146",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A7146.pdf",
+          "detalle": "Circular OPRAC 1 - 1070 RUNOR 1 - 1614 CONAU 1 - 1438 Proveedores no financieros de crédito. Adecuaciones. (22/10/2020)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 7,
+        "motivos": [
+          "sujetos obligados",
+          "protección de usuarios de servicios financieros",
+          "entidades financieras",
+          "emitida por el BCRA"
+        ],
+        "temas": [
+          "usuarios",
+          "general",
+          "lavado"
+        ],
+        "fuerte": true
+      },
+      "avisoBO": "89509/26",
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central modificó los requisitos y regímenes informativos para los proveedores no financieros de crédito y emisores de tarjetas.",
+        "comoAfecta": "SYS no es un proveedor no financiero de crédito.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-11-29: no hubo edición.",
+    "Boletín Oficial del 2026-11-30: 70 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8514).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13266).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102577).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
