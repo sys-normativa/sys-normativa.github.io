@@ -47,7 +47,9 @@
     "post-103687",
     "post-103632"
   ],
-  "fallasAvisadas": [],
+  "fallasAvisadas": [
+    "Boletín Oficial"
+  ],
   "rentasVistas": [
     "p=102381",
     "p=102371",
@@ -70,10 +72,13 @@
     "p=100623",
     "p=100746"
   ],
-  "fallasDesde": {},
+  "fallasDesde": {
+    "Boletín Oficial del 2026-11-30": "2026-12-01T12:51:37.277Z",
+    "Boletín Oficial del 2026-12-01": "2026-12-01T12:51:37.277Z"
+  },
   "boletinHoy": {
     "fecha": "2026-11-30",
     "normas": 70
   },
-  "ultimaCorrida": "2026-12-01T00:49:01.560Z"
+  "ultimaCorrida": "2026-12-01T12:51:37.277Z"
 }
