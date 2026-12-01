@@ -1,9 +1,9 @@
 {
   "fecha": "2026-12-01",
-  "generado": "1/12/2026 a las 10:49",
+  "generado": "1/12/2026 a las 11:07",
   "hallazgos": [],
   "revisado": [
-    "Boletín Oficial del 2026-11-30: 70 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-01: 100 normas.",
     "BCRA \"A\": 0 nuevas (última leída: A 8516).",
     "BCRA \"B\": 0 nuevas (última leída: B 13266).",
     "BCRA \"C\": 0 nuevas (última leída: C 102584); se siguen buscando C 102578, salteadas.",
@@ -12,11 +12,7 @@
     "Prensa del BCRA: 0 noticias nuevas.",
     "Resumen con IA: no hubo normas para resumir."
   ],
-  "errores": [
-    "Boletín Oficial del 2026-12-01: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351135/20261201"
-  ],
+  "errores": [],
   "demoras": [],
-  "enCurso": [
-    "Boletín Oficial del 2026-12-01"
-  ]
+  "enCurso": []
 }
