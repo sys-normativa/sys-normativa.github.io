@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
-    "A": 8514,
+    "A": 8516,
     "B": 13266,
-    "C": 102577
+    "C": 102584
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8505",
@@ -19,7 +19,12 @@
   "pendientes": {
     "A": [],
     "B": [],
-    "C": []
+    "C": [
+      {
+        "numero": 102578,
+        "desde": "2026-11-30"
+      }
+    ]
   },
   "prensaVistas": [
     "post-111541",
@@ -44,6 +49,7 @@
   ],
   "fallasAvisadas": [],
   "rentasVistas": [
+    "p=102381",
     "p=102371",
     "p=102230",
     "p=102062",
@@ -69,5 +75,5 @@
     "fecha": "2026-11-30",
     "normas": 70
   },
-  "ultimaCorrida": "2026-11-30T12:48:27.263Z"
+  "ultimaCorrida": "2026-12-01T00:49:01.560Z"
 }

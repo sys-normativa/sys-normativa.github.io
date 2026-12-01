@@ -1,7 +1,104 @@
 {
   "fecha": "2026-11-30",
-  "generado": "30/11/2026 a las 09:48",
+  "generado": "30/11/2026 a las 21:49",
   "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8515",
+      "asunto": "Comunicación A 8471. Actualización de textos ordenados.",
+      "fecha": "30/11/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8515.pdf",
+      "tipo": "Actualización del texto ordenado",
+      "queCambia": "El BCRA envía en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en los textos ordenados sobre Lineamientos para la Gestión de Riesgos en las Entidades Financieras y Lineamientos para el Gobierno Societario en Entidades Financieras, atento a lo dispuesto por la resolución difundida por la Comunicación A 8471.",
+      "paraQue": "",
+      "tema": "pagos",
+      "comoAfecta": [
+        "Dirigida a los proveedores de servicios de pago, categoría que comprende a SYS.",
+        "Alcanza la operatoria de pagos de SYS: envío, acreditación y rechazo de pagos con QR y transferencias. Puede requerir cambios en el producto o en la integración con entidades y redes.",
+        "No incorpora disposiciones nuevas: actualiza el texto ordenado con lo dispuesto por la comunicación A 8471."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 8471",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8471.pdf",
+          "detalle": "Gestión del riesgo de fraude. Lineamientos para la Gestión de Riesgos en las Entidades Financieras. Lineamientos para el Gobierno Societario en Entidades Financieras. Proveedores de Servicios de Pago. Adecuaciones. (27/08/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 21,
+        "motivos": [
+          "dirigida a los proveedores de servicios de pago",
+          "proveedores de servicios de pago",
+          "cuentas de pago",
+          "PSP/PSPCP",
+          "sujetos obligados",
+          "protección de usuarios de servicios financieros",
+          "riesgos de tecnología y seguridad de la información",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "usuarios",
+          "tecnologia",
+          "lavado",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "El Banco Central actualiza el texto ordenado sobre lineamientos para la gestión de riesgos incorporando nuevas exigencias sobre riesgo operacional y de fraude.",
+        "comoAfecta": "SYS debe adecuar su marco de gestión de riesgos operacionales y de fraude a los nuevos lineamientos del BCRA.",
+        "queHacer": "Adecuar el marco de gestión de riesgos operacionales y antifraude a los nuevos lineamientos exigidos por el BCRA.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "fuente": "Rentas Córdoba",
+      "emisor": "Rentas Córdoba (Ingresos Brutos de Córdoba)",
+      "titulo": "Resolución General N° 2233/2026 – Padrón de Diciembre de 2026 de contribuyentes para los regímenes SIRCREB, SIRPEI, SIRTAC y SIRCUPA",
+      "asunto": "",
+      "fecha": "30/11/2026",
+      "url": "https://www.rentascordoba.gob.ar/cms/resolucion-general-n-2233-2026-padron-de-diciembre-de-2026-de-contribuyentes-para-los-regimenes-sircreb-sirpei-sirtac-y-sircupa/",
+      "tipo": "Resolucion General de Córdoba",
+      "queCambia": "(Se relaciona con el Decreto N° 2445/2023 (B.O. 28-12-2023) y sus modificatorios, y la Resolución N° 454-D/2023 del Ministerio de Economía y Gestión Pública (B.O. 10-10-2023) y sus modificatorias)\nAprueba y envía a la Comisión Arbitral del Convenio Multilateral el listado de contribuyentes correspondiente a Diciembre de 2026 para los regímenes SIRCREB, SIRPEI, SIRTAC y SIRCUPA el que determina qué contribuyentes estarán alcanzados por estos sistemas y la alícuota que se les aplicará como pago a cuenta del Impuesto sobre los Ingresos Brutos. Los contribuyentes pueden consultar su situación a través de SIFERE Web con Clave Fiscal.",
+      "paraQue": "",
+      "tema": "iibb",
+      "comoAfecta": [
+        "Norma tributaria de la Provincia de Córdoba que menciona materias propias de la actividad de SYS: SIRCUPA (IIBB sobre cuentas de pago), SIRTAC / regímenes de recaudación de IIBB, Convenio Multilateral / IIBB.",
+        "Retenciones de Ingresos Brutos sobre las acreditaciones en cuentas de pago. Puede modificar las alícuotas aplicables a los clientes de SYS o sus obligaciones como agente."
+      ],
+      "queHacer": "Evaluar el impacto en las obligaciones de Ingresos Brutos de SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "…del Convenio Multilateral el listado de contribuyentes correspondiente a Diciembre de 2026 para los regímenes SIRCREB, SIRPEI, SIRTAC y SIRCUPA el que determina qué contribuyentes estarán alcanzados por estos sistemas y la alícuota que se les aplicará como pago a cuenta del Impuesto sobre los Ingresos…",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 10,
+        "motivos": [
+          "SIRCUPA (IIBB sobre cuentas de pago)",
+          "SIRTAC / regímenes de recaudación de IIBB",
+          "Convenio Multilateral / IIBB",
+          "emitida por Rentas (Ingresos Brutos provincial)"
+        ],
+        "temas": [
+          "iibb"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "Rentas Córdoba aprueba y envía el padrón de contribuyentes de Diciembre de 2026 para el régimen SIRCUPA.",
+        "comoAfecta": "SYS debe utilizar el nuevo padrón para calcular las retenciones de Ingresos Brutos en cuentas de pago.",
+        "queHacer": "Aplicar el padrón de Diciembre de 2026 para las retenciones de SIRCUPA.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
     {
       "fuente": "Boletín Oficial",
       "emisor": "Banco Central (BCRA)",
@@ -51,17 +148,65 @@
         "comoAfecta": "SYS no es un proveedor no financiero de crédito.",
         "modelo": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8516",
+      "asunto": "Operaciones al Contado a Liquidar y a Término, Pases, Cauciones, otros Derivados y con Fondos Comunes de Inversión. Política de Crédito. Capitales Mínimos de las Entidades Financieras. Distribución de Resultados. Ratio de Apalancamiento. Actualización.",
+      "fecha": "30/11/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8516.pdf",
+      "tipo": "Actualización del texto ordenado",
+      "queCambia": "El BCRA envía en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en los textos ordenados de la referencia, en función de las disposiciones difundidas por la Comunicación A 8490. Por otra parte, les informamos que se adecuaron los puntos 6.2.2.4. y 6.2.2.6. del texto ordenado sobre Capitales Mínimos de las Entidades Financieras, referidos al método de los plazos residuales aplicable al cálculo de la exigencia de capital por riesgo de mercado –componente de riesgo general de tasa de interés–, conforme a una corrección editorial del párrafo MAR40.28 del marco de Basilea consolidado.",
+      "paraQue": "",
+      "tema": "informativo",
+      "comoAfecta": [
+        "No está dirigida a los PSP (destinatarios: entidades financieras), pero trata materias vinculadas a la actividad de SYS.",
+        "Modifica la información a presentar al BCRA, su formato o su periodicidad.",
+        "No incorpora disposiciones nuevas: actualiza el texto ordenado con lo dispuesto por la comunicación A 8490."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "…en todos sus medios digitales en donde se presente ese servicio (banca por Internet –home banking–, aplicaciones de banca móvil, billeteras digitales interoperables, etc.) la variación del valor de la cuotaparte de los últimos 7 días corridos expresada como tasa nominal anual –neta de honorarios de…",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 8490",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8490.pdf",
+          "detalle": "Operaciones al Contado a Liquidar y a Término, Pases, Cauciones, otros Derivados y con Fondos Comunes de Inversión. Política de Crédito. Capitales Mínimos de las Entidades Financieras. Distribución de Resultados. Adecuaciones. (08/10/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 7,
+        "motivos": [
+          "billeteras virtuales/digitales",
+          "sujetos obligados",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "lavado",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central actualizó textos ordenados dirigidos exclusivamente a entidades financieras.",
+        "comoAfecta": "La norma está dirigida a bancos y no a proveedores de servicios de pago.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "revisado": [
     "Boletín Oficial del 2026-11-30: 70 normas.",
-    "BCRA \"A\": 0 nuevas (última leída: A 8514).",
+    "BCRA \"A\": 2 nuevas (última leída: A 8516).",
     "BCRA \"B\": 0 nuevas (última leída: B 13266).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102577).",
+    "BCRA \"C\": 6 nuevas (última leída: C 102584); se siguen buscando C 102578, salteadas.",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
-    "Rentas Córdoba: 0 normas nuevas.",
+    "Rentas Córdoba: 1 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: no hubo normas para resumir."
+    "Resumen con IA: 3 de 3 normas."
   ],
   "errores": [],
   "demoras": [],
