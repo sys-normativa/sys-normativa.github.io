@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-04",
-  "generado": "4/12/2026 a las 15:13",
+  "generado": "4/12/2026 a las 15:35",
   "hallazgos": [
     {
       "fuente": "BCRA",
@@ -52,16 +52,16 @@
   "revisado": [
     "BCRA \"A\": 0 nuevas (última leída: A 8517).",
     "BCRA \"B\": 0 nuevas (última leída: B 13269).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102607); se siguen buscando C 102578, salteadas.",
+    "BCRA \"C\": 4 nuevas (última leída: C 102611); se siguen buscando C 102578, salteadas.",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
     "Resumen con IA: no hubo normas para resumir."
   ],
   "errores": [
-    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351245/20261202",
+    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351246/20261202",
     "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351294/20261203",
-    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351378/20261204"
+    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351379/20261204"
   ],
   "demoras": [
     "Boletín Oficial del 2026-12-02: la consulta se encuentra demorada; se completará automáticamente en la próxima actualización.",
