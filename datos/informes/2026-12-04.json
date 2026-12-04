@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-04",
-  "generado": "4/12/2026 a las 01:35",
+  "generado": "4/12/2026 a las 01:55",
   "hallazgos": [],
   "revisado": [
     "BCRA \"A\": 0 nuevas (última leída: A 8517).",
@@ -13,7 +13,7 @@
   ],
   "errores": [
     "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351245/20261202",
-    "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351294/20261203",
+    "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351296/20261203",
     "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351379/20261204"
   ],
   "demoras": [],
