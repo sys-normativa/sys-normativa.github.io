@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-04",
-  "generado": "4/12/2026 a las 13:48",
+  "generado": "4/12/2026 a las 14:10",
   "hallazgos": [
     {
       "fuente": "BCRA",
@@ -52,11 +52,11 @@
   "revisado": [
     "BCRA \"A\": 0 nuevas (última leída: A 8517).",
     "BCRA \"B\": 0 nuevas (última leída: B 13269).",
-    "BCRA \"C\": 2 nuevas (última leída: C 102607); se siguen buscando C 102578, salteadas.",
+    "BCRA \"C\": 0 nuevas (última leída: C 102607); se siguen buscando C 102578, salteadas.",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: 1 de 1 normas."
+    "Resumen con IA: no hubo normas para resumir."
   ],
   "errores": [
     "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351246/20261202",
