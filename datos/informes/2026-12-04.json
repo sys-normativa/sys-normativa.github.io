@@ -1,7 +1,63 @@
 {
   "fecha": "2026-12-04",
-  "generado": "4/12/2026 a las 17:00",
+  "generado": "4/12/2026 a las 17:22",
   "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8518",
+      "asunto": "Proveedores de Servicios de Pago. Actualización.",
+      "fecha": "04/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8518.pdf",
+      "tipo": "Actualización del texto ordenado",
+      "queCambia": "El BCRA envía en anexo las hojas que, en reemplazo de las oportunamente provistas, corresponde incorporar en el texto ordenado sobre Proveedores de Servicios de Pago, atento a lo dispuesto por la resolución difundida mediante la Comunicación A 8471.",
+      "paraQue": "",
+      "tema": "psp",
+      "comoAfecta": [
+        "Dirigida a los proveedores de servicios de pago que ofrecen cuentas de pago, categoría que comprende a SYS.",
+        "Régimen que habilita a SYS a operar como proveedor de servicios de pago. Sus cambios pueden alcanzar el registro, el resguardo de fondos de clientes, la información a clientes y los reportes al BCRA.",
+        "No incorpora disposiciones nuevas: actualiza el texto ordenado con lo dispuesto por la comunicación A 8471."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 8471",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8471.pdf",
+          "detalle": "Gestión del riesgo de fraude. Lineamientos para la Gestión de Riesgos en las Entidades Financieras. Lineamientos para el Gobierno Societario en Entidades Financieras. Proveedores de Servicios de Pago. Adecuaciones. (27/08/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 23,
+        "motivos": [
+          "dirigida a los proveedores de servicios de pago",
+          "proveedores de servicios de pago",
+          "cuentas de pago",
+          "PSP/PSPCP",
+          "pagos con transferencia / QR",
+          "transferencia electrónica de fondos",
+          "agregadores / adquirentes",
+          "fraude / seguridad en pagos",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "pagos",
+          "tecnologia",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "El Banco Central actualiza el texto ordenado sobre Proveedores de Servicios de Pago incorporando las exigencias de gestión del riesgo operacional y prevención del fraude para los PSPCP y estableciendo un cronograma de implementación hasta el 31/08/2027.",
+        "comoAfecta": "SYS debe cumplir con el marco de gestión del riesgo operacional y fraude según las etapas establecidas por el BCRA.",
+        "queHacer": "Cumplir con las etapas del cronograma de implementación de la gestión del riesgo de fraude y remitir los informes correspondientes a la SEFYC según los plazos establecidos.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
     {
       "fuente": "BCRA",
       "emisor": "Banco Central (BCRA)",
@@ -50,18 +106,18 @@
     }
   ],
   "revisado": [
-    "BCRA \"A\": 0 nuevas (última leída: A 8517).",
+    "BCRA \"A\": 1 nuevas (última leída: A 8518).",
     "BCRA \"B\": 0 nuevas (última leída: B 13269).",
     "BCRA \"C\": 0 nuevas (última leída: C 102612); se siguen buscando C 102578, salteadas.",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: no hubo normas para resumir."
+    "Resumen con IA: 1 de 1 normas."
   ],
   "errores": [
-    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351246/20261202",
-    "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351294/20261203",
-    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351379/20261204"
+    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351245/20261202",
+    "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351295/20261203",
+    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351378/20261204"
   ],
   "demoras": [
     "Boletín Oficial del 2026-12-02: la consulta se encuentra demorada; se completará automáticamente en la próxima actualización.",
