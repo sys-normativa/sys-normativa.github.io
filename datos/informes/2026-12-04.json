@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-04",
-  "generado": "4/12/2026 a las 11:16",
+  "generado": "4/12/2026 a las 11:37",
   "hallazgos": [],
   "revisado": [
     "BCRA \"A\": 0 nuevas (última leída: A 8517).",
@@ -12,9 +12,9 @@
     "Resumen con IA: no hubo normas para resumir."
   ],
   "errores": [
-    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351248/20261202",
+    "Boletín Oficial del 2026-12-02: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351246/20261202",
     "Boletín Oficial del 2026-12-03: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351294/20261203",
-    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351378/20261204"
+    "Boletín Oficial del 2026-12-04: HTTP 429 en https://www.boletinoficial.gob.ar/detalleAviso/primera/351379/20261204"
   ],
   "demoras": [
     "Boletín Oficial del 2026-12-02: la consulta se encuentra demorada; se completará automáticamente en la próxima actualización.",
