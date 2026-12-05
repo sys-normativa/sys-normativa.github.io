@@ -15,7 +15,7 @@
     "t-rmgcti": "A 8401",
     "t-excbio": "A 8512"
   },
-  "boletinHasta": "2026-12-01",
+  "boletinHasta": "2026-12-04",
   "pendientes": {
     "A": [],
     "B": [],
@@ -48,9 +48,7 @@
     "post-103687",
     "post-103632"
   ],
-  "fallasAvisadas": [
-    "Boletín Oficial"
-  ],
+  "fallasAvisadas": [],
   "rentasVistas": [
     "p=102409",
     "p=102381",
@@ -74,15 +72,10 @@
     "p=100623",
     "p=100746"
   ],
-  "fallasDesde": {
-    "Boletín Oficial del 2026-12-02": "2026-12-03T12:51:12.163Z",
-    "Boletín Oficial del 2026-12-03": "2026-12-03T12:51:12.163Z",
-    "Boletín Oficial del 2026-12-04": "2026-12-05T03:20:01.554Z",
-    "Boletín Oficial del 2026-12-05": "2026-12-05T03:20:01.554Z"
-  },
+  "fallasDesde": {},
   "boletinHoy": {
-    "fecha": "2026-12-04",
-    "normas": 87
+    "fecha": "2026-12-05",
+    "normas": 0
   },
-  "ultimaCorrida": "2026-12-05T14:16:55.087Z"
+  "ultimaCorrida": "2026-12-05T14:34:29.473Z"
 }
