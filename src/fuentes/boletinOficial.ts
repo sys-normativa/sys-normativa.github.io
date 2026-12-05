@@ -88,15 +88,44 @@ export async function avisosDelDia(fecha: string): Promise<AvisoBO[]> {
   if (!web.ok) throw new Error(`HTTP ${web.status} al pedir la sección del día`);
   const lista = parsearLista(await web.text());
   const delDia = lista.filter((r) => r.ruta.endsWith(`/${fecha}`));
-  // La página del día respondió pero no se reconoce ningún aviso: lo más
-  // probable es que haya cambiado el formato. Nunca se informa como "no hubo
-  // edición", porque eso escondería las normas del día.
-  if (!delDia.length) throw new Error('la página del día respondió, pero no se pudo leer ningún aviso (¿cambió el formato del sitio?)');
-  // Pedidos en paralelo: 4 en la corrida diaria; los estudios pueden pedir más.
-  const avisos = await enParalelo(delDia, Number(process.env.BO_PARALELO) || 4, async (r) => {
-    const texto = parsearCuerpo(await pedirTexto(BASE + r.ruta));
-    return { id: r.id, url: BASE + r.ruta, organismo: r.organismo, titulo: r.titulo, texto, numero: numeroDeAviso(texto) };
+  // La página del día respondió sin avisos. Desde el 5/12/2026 un día sin
+  // edición (sábado) ya no redirige a la portada: muestra la sección vacía.
+  // Decide el repositorio de PDF: si no lista edición ese día, no la hubo; si
+  // la lista, se lee de ahí (puede ser que haya cambiado el formato de la web).
+  // Nunca se informa "no hubo edición" sin esa confirmación.
+  if (!delDia.length) {
+    try {
+      return await avisosDelPdf(fecha);
+    } catch (e) {
+      throw new Error(`la página del día respondió sin avisos y no se pudo confirmar en el PDF del día si hubo edición: ${(e as Error).message}`);
+    }
+  }
+  // Si el sitio corta los pedidos de cada aviso (HTTP 429, "demasiados
+  // pedidos", desde GitHub el 3 al 5/12/2026), se deja de pedir y el día se lee
+  // del PDF, que trae el texto completo de todos los avisos en un solo pedido.
+  // Pedidos de a 2 en la corrida diaria; los estudios pueden pedir más.
+  let fallo: Error | undefined;
+  const avisos = await enParalelo(delDia, Number(process.env.BO_PARALELO) || 2, async (r) => {
+    if (fallo) return undefined;
+    try {
+      const texto = parsearCuerpo(await pedirTexto(BASE + r.ruta, 2));
+      return { id: r.id, url: BASE + r.ruta, organismo: r.organismo, titulo: r.titulo, texto, numero: numeroDeAviso(texto) };
+    } catch (e) {
+      fallo ??= e as Error;
+      return undefined;
+    }
   });
+  if (fallo) {
+    try {
+      return await avisosDelPdf(fecha);
+    } catch (e2) {
+      throw new Error(`${fallo.message}; tampoco se pudo leer el PDF del día: ${(e2 as Error).message}`);
+    }
+  }
+  return revisarTextos(avisos as AvisoBO[]);
+}
+
+function revisarTextos(avisos: AvisoBO[]): AvisoBO[] {
   // Lo mismo con el texto de cada aviso: sin texto, el filtro solo vería el título.
   const sinTexto = avisos.filter((a) => !a.texto).length;
   if (sinTexto > avisos.length / 4) throw new Error(`no se pudo leer el texto de ${sinTexto} de ${avisos.length} avisos (¿cambió el formato del sitio?)`);

@@ -52,8 +52,8 @@ function explicarFalla(e: unknown, intentos: number): Error {
   return err instanceof Error ? err : new Error(String(e));
 }
 
-export async function pedirTexto(url: string): Promise<string> {
-  const res = await pedir(url);
+export async function pedirTexto(url: string, intentos?: number): Promise<string> {
+  const res = await pedir(url, intentos);
   if (!res.ok) throw new Error(`HTTP ${res.status} en ${url}`);
   return res.text();
 }
