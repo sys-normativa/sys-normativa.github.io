@@ -1,0 +1,64 @@
+{
+  "fecha": "2026-12-09",
+  "generado": "9/12/2026 a las 09:48",
+  "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Se actualizó el texto ordenado \"Proveedores de servicios de pago\"",
+      "asunto": "Ahora incorpora la Comunicación \"A\" 8518",
+      "fecha": "04/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-snp-psp.pdf#A8518",
+      "tipo": "Cambio en un texto ordenado",
+      "queCambia": "El BCRA actualizó la versión consolidada de \"Proveedores de servicios de pago\". Antes llegaba hasta la Comunicación A 8505; ahora incorpora la A 8518. Las modificaciones se destacan en el texto ordenado.",
+      "paraQue": "",
+      "tema": "psp",
+      "comoAfecta": [
+        "Texto ordenado que regula la actividad de SYS.",
+        "Régimen que habilita a SYS a operar como proveedor de servicios de pago. Sus cambios pueden alcanzar el registro, el resguardo de fondos de clientes, la información a clientes y los reportes al BCRA.",
+        "Corresponde revisar la comunicación incorporada si no fue informada previamente."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación A 8518",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8518.pdf",
+          "detalle": "Proveedores de Servicios de Pago. Actualización. (04/12/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 0,
+        "motivos": [
+          "tema normativo que regula a SYS"
+        ],
+        "temas": [
+          "psp"
+        ]
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "El Banco Central actualizó el texto ordenado de Proveedores de servicios de pago para incorporar la Comunicación A 8518.",
+        "comoAfecta": "SYS debe consultar la Comunicación A 8518 para conocer el cambio normativo de fondo incorporado en el texto ordenado.",
+        "queHacer": "Leer la Comunicación A 8518 citada en el texto ordenado para implementar las modificaciones reglamentarias.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-08: no hubo edición.",
+    "Boletín Oficial del 2026-12-09: 76 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8518).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13269).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102613); se siguen buscando C 102578, salteadas.",
+    "Textos ordenados del BCRA: 9 temas, 1 cambiaron.",
+    "Rentas Córdoba: 1 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}

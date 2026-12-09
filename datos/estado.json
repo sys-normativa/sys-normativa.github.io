@@ -5,7 +5,7 @@
     "C": 102613
   },
   "textosOrdenados": {
-    "t-snp-psp": "A 8505",
+    "t-snp-psp": "A 8518",
     "t-snp-tr": "A 8295",
     "t-snp-tr-nc": "A 8477",
     "t-snp-spd": "A 8303",
@@ -15,7 +15,7 @@
     "t-rmgcti": "A 8401",
     "t-excbio": "A 8512"
   },
-  "boletinHasta": "2026-12-07",
+  "boletinHasta": "2026-12-08",
   "pendientes": {
     "A": [],
     "B": [],
@@ -50,6 +50,7 @@
   ],
   "fallasAvisadas": [],
   "rentasVistas": [
+    "p=102425",
     "p=102409",
     "p=102381",
     "p=102371",
@@ -74,8 +75,8 @@
   ],
   "fallasDesde": {},
   "boletinHoy": {
-    "fecha": "2026-12-08",
-    "normas": 0
+    "fecha": "2026-12-09",
+    "normas": 76
   },
-  "ultimaCorrida": "2026-12-09T00:48:25.269Z"
+  "ultimaCorrida": "2026-12-09T12:48:50.652Z"
 }
