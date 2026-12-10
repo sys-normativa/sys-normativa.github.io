@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
     "A": 8518,
-    "B": 13269,
-    "C": 102613
+    "B": 13270,
+    "C": 102619
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -50,6 +50,7 @@
   ],
   "fallasAvisadas": [],
   "rentasVistas": [
+    "p=102581",
     "p=102425",
     "p=102409",
     "p=102381",
@@ -78,5 +79,5 @@
     "fecha": "2026-12-09",
     "normas": 76
   },
-  "ultimaCorrida": "2026-12-09T12:48:50.652Z"
+  "ultimaCorrida": "2026-12-10T00:48:19.510Z"
 }
