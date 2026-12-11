@@ -15,7 +15,7 @@
     "t-rmgcti": "A 8401",
     "t-excbio": "A 8512"
   },
-  "boletinHasta": "2026-12-09",
+  "boletinHasta": "2026-12-10",
   "pendientes": {
     "A": [],
     "B": [],
@@ -50,6 +50,7 @@
   ],
   "fallasAvisadas": [],
   "rentasVistas": [
+    "p=102647",
     "p=102581",
     "p=102425",
     "p=102409",
@@ -76,8 +77,8 @@
   ],
   "fallasDesde": {},
   "boletinHoy": {
-    "fecha": "2026-12-10",
-    "normas": 125
+    "fecha": "2026-12-11",
+    "normas": 53
   },
-  "ultimaCorrida": "2026-12-11T00:48:46.330Z"
+  "ultimaCorrida": "2026-12-11T12:49:02.284Z"
 }
