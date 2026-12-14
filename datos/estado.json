@@ -15,7 +15,7 @@
     "t-rmgcti": "A 8401",
     "t-excbio": "A 8512"
   },
-  "boletinHasta": "2026-12-12",
+  "boletinHasta": "2026-12-13",
   "pendientes": {
     "A": [],
     "B": [],
@@ -77,8 +77,8 @@
   ],
   "fallasDesde": {},
   "boletinHoy": {
-    "fecha": "2026-12-13",
-    "normas": 0
+    "fecha": "2026-12-14",
+    "normas": 83
   },
-  "ultimaCorrida": "2026-12-14T00:48:29.974Z"
+  "ultimaCorrida": "2026-12-14T12:47:57.451Z"
 }

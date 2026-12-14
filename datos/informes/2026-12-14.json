@@ -1,0 +1,149 @@
+{
+  "fecha": "2026-12-14",
+  "generado": "14/12/2026 a las 09:48",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Comisión Arbitral Convenio Multilateral del 18.8.77",
+      "titulo": "Resolución General 17/2026",
+      "asunto": "",
+      "fecha": "14/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261214#:~:text=Resoluci%C3%B3n%20General%2017%2F2026",
+      "avisoBO": "93487/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Establécese para el período fiscal 2027 las fechas de vencimiento para la presentación y pago de las declaraciones juradas decenales, referidas al Sistema Informático de Recaudación y Control de Acreditaciones en Cuentas de Pago “SIRCUPA”, aplicable sobre los importes que sean acreditados en cuentas de pago de las empresas Proveedoras de Servicio de Pago (PSPOCP), que se detallan en el anexo que se aprueba como parte integrante de la presente resolución.",
+      "paraQue": "",
+      "tema": "iibb",
+      "comoAfecta": [
+        "Menciona materias propias de la actividad de SYS: cuentas de pago, SIRCUPA (IIBB sobre cuentas de pago), Convenio Multilateral / IIBB.",
+        "Retenciones de Ingresos Brutos sobre las acreditaciones en cuentas de pago. Puede modificar las alícuotas aplicables a los clientes de SYS o sus obligaciones como agente."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "El Sistema Informático de Recaudación y Control de Acreditaciones en Cuentas de Pago “SIRCUPA” (Resolución",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 13,
+        "motivos": [
+          "cuentas de pago",
+          "SIRCUPA (IIBB sobre cuentas de pago)",
+          "Convenio Multilateral / IIBB",
+          "emitida por la Comisión Arbitral"
+        ],
+        "temas": [
+          "iibb",
+          "psp"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "La Comisión Arbitral establece el calendario de vencimientos para la presentación y pago de las declaraciones juradas decenales del SIRCUPA para el período fiscal 2027.",
+        "comoAfecta": "SYS debe cumplir con el nuevo cronograma de vencimientos de SIRCUPA para las acreditaciones en cuentas de pago durante 2027.",
+        "queHacer": "Adoptar el cronograma de vencimientos de declaraciones juradas decenales de SIRCUPA para el período fiscal 2027 dispuesto en el anexo de la norma.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Comisión Arbitral Convenio Multilateral del 18.8.77",
+      "titulo": "Resolución General 15/2026",
+      "asunto": "",
+      "fecha": "14/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261214#:~:text=Resoluci%C3%B3n%20General%2015%2F2026",
+      "avisoBO": "93465/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Establécese el calendario de vencimientos que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución, para la presentación de declaraciones juradas y pagos por parte de los agentes de retención y percepción del impuesto sobre los ingresos brutos incluidos en el SIRCAR, durante el ejercicio fiscal 2027.",
+      "paraQue": "",
+      "tema": "iibb",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (SIRTAC / regímenes de recaudación de IIBB, Convenio Multilateral / IIBB, retenciones/percepciones), sin mencionar expresamente su actividad.",
+        "Retenciones de Ingresos Brutos sobre las acreditaciones en cuentas de pago. Puede modificar las alícuotas aplicables a los clientes de SYS o sus obligaciones como agente."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 6,
+        "motivos": [
+          "SIRTAC / regímenes de recaudación de IIBB",
+          "Convenio Multilateral / IIBB",
+          "retenciones/percepciones",
+          "emitida por la Comisión Arbitral",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "iibb",
+          "impuestos"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La Comisión Arbitral establece el calendario de vencimientos 2027 para los agentes de retención del sistema SIRCAR.",
+        "comoAfecta": "SYS opera bajo el sistema SIRCUPA, no SIRCAR.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Comisión Arbitral Convenio Multilateral del 18.8.77",
+      "titulo": "Resolución General 18/2026",
+      "asunto": "",
+      "fecha": "14/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261214#:~:text=Resoluci%C3%B3n%20General%2018%2F2026",
+      "avisoBO": "93489/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Establécese el calendario de vencimientos para la presentación de declaraciones juradas y pago por parte de los agentes de retención del impuesto sobre los ingresos brutos incluidos en el Sistema de Recaudación sobre Tarjetas de Crédito y Compra “SIRTAC”, durante el ejercicio fiscal 2027, que se detalla en el anexo que se aprueba como parte integrante de la presente Resolución.",
+      "paraQue": "",
+      "tema": "iibb",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (SIRTAC / regímenes de recaudación de IIBB, Convenio Multilateral / IIBB, retenciones/percepciones), sin mencionar expresamente su actividad.",
+        "Retenciones de Ingresos Brutos sobre las acreditaciones en cuentas de pago. Puede modificar las alícuotas aplicables a los clientes de SYS o sus obligaciones como agente."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 6,
+        "motivos": [
+          "SIRTAC / regímenes de recaudación de IIBB",
+          "Convenio Multilateral / IIBB",
+          "retenciones/percepciones",
+          "emitida por la Comisión Arbitral",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "iibb",
+          "impuestos"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La Comisión Arbitral establece el calendario de vencimientos 2027 para los agentes de retención del SIRTAC.",
+        "comoAfecta": "SYS es agente de SIRCUPA y no del SIRTAC.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-13: no hubo edición.",
+    "Boletín Oficial del 2026-12-14: 83 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8519).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13270).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102635); se siguen buscando C 102578, salteadas.",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 3 de 3 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
