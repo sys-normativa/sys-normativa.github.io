@@ -1,0 +1,66 @@
+{
+  "fecha": "2026-12-17",
+  "generado": "17/12/2026 a las 09:49",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Comisión Nacional de Valores",
+      "titulo": "Resolución General 1183/2026",
+      "asunto": "",
+      "fecha": "17/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261217#:~:text=Resoluci%C3%B3n%20General%201183%2F2026",
+      "avisoBO": "94687/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Sustituir los artículos 13 y 14 de la Sección IX del Capítulo IV del Título V de las NORMAS (N.T. 2013 y mod.), por el siguiente texto: “ARTÍCULO 13.- La solicitud de oferta pública, o la notificación cuando se trate de oferta pública automática, deberá estar acompañada de la siguiente documentación, según corresponda a cada uno de los regímenes dispuestos en el artículo 11 del presente Capítulo: 1.",
+      "paraQue": "A tales efectos, resulta pertinente distinguir ambas modalidades en función de la forma en que se canaliza",
+      "tema": "cnv",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (activos virtuales (PSAV)), sin mencionar expresamente su actividad.",
+        "Aplica si SYS remunera saldos mediante fondos comunes de inversión u opera con activos virtuales."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "En caso de que el FF se constituya mediante la entrega de bienes (incluidos activos virtuales), estos deberán",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 3500 del BCRA",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3500.pdf",
+          "detalle": "Circular CAMEX 1 – 333. Disposiciones para la determinación del tipo de cambio de referencia ()"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 4,
+        "motivos": [
+          "activos virtuales (PSAV)",
+          "emitida por la CNV",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "cnv"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La norma modifica los requisitos de información y procedimientos para la oferta pública de fideicomisos financieros ante la CNV.",
+        "comoAfecta": "La norma regula fideicomisos financieros y no afecta la operatoria de billetera virtual de SYS.",
+        "modelo": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-16: 47 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-17: 79 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8523).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13273).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102648).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
