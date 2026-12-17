@@ -1,17 +1,62 @@
 {
   "fecha": "2026-12-16",
-  "generado": "16/12/2026 a las 09:49",
-  "hallazgos": [],
+  "generado": "16/12/2026 a las 21:48",
+  "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Se actualizó el texto ordenado \"Protección de los usuarios de servicios financieros\"",
+      "asunto": "Ahora incorpora la Comunicación \"A\" 8523",
+      "fecha": "15/12/26",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-pusf.pdf#A8523",
+      "tipo": "Cambio en un texto ordenado",
+      "queCambia": "El BCRA actualizó la versión consolidada de \"Protección de los usuarios de servicios financieros\". Antes llegaba hasta la Comunicación A 8433; ahora incorpora la A 8523. Las modificaciones se destacan en el texto ordenado.",
+      "paraQue": "",
+      "tema": "usuarios",
+      "comoAfecta": [
+        "Texto ordenado que regula la actividad de SYS.",
+        "Normas sobre comisiones, información al cliente y reclamos. Su aplicación a SYS es parcial, dado que sus clientes son empresas.",
+        "Corresponde revisar la comunicación incorporada si no fue informada previamente."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación A 8523",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8523.pdf",
+          "detalle": "Comunicación A 8513. Actualización de textos ordenados. (15/12/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 0,
+        "motivos": [
+          "tema normativo que regula a SYS",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "usuarios"
+        ]
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central actualizó el texto ordenado de protección de usuarios incorporando la Comunicación A 8523.",
+        "comoAfecta": "Es una actualización formal que compila normas previas sin crear obligaciones nuevas.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
   "revisado": [
-    "Boletín Oficial del 2026-12-15: 81 normas (día anterior, vuelto a mirar por si quedó algo).",
     "Boletín Oficial del 2026-12-16: 47 normas.",
     "BCRA \"A\": 0 nuevas (última leída: A 8523).",
-    "BCRA \"B\": 0 nuevas (última leída: B 13272).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102643); se siguen buscando C 102578, salteadas.",
-    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "BCRA \"B\": 1 nuevas (última leída: B 13273).",
+    "BCRA: apareció la C 102578, que estaba salteada desde el 2026-11-30.",
+    "BCRA \"C\": 5 nuevas (última leída: C 102648).",
+    "Textos ordenados del BCRA: 9 temas, 1 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: no hubo normas para resumir."
+    "Resumen con IA: 1 de 1 normas."
   ],
   "errores": [],
   "demoras": [],
