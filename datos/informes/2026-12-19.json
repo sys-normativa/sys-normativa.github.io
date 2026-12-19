@@ -1,0 +1,63 @@
+{
+  "fecha": "2026-12-19",
+  "generado": "19/12/2026 a las 02:12",
+  "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8525",
+      "asunto": "RI sobre Información Contable. Adecuaciones",
+      "fecha": "18/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8525.pdf",
+      "tipo": "Comunicación normativa",
+      "queCambia": "El BCRA comunica acerca de las modificaciones efectuadas en el régimen informativo de la referencia, con vigencia desde los ejercicios económicos cerrados a partir del 31.12.26, inclusive. Al respecto, se incorpora un anexo con información agrupada sobre activos, pasivos y resultados vinculados con las funciones desempeñadas por el proveedor de servicios de pago informante, que se deberá presentar con el mismo vencimiento que los estados contables anuales respectivos. Para los ejercicios económicos finalizados a partir del 31.12.26 inclusive y hasta el 30.12.27, el anexo se deberá remitir excepcionalmente en formato PDF.",
+      "paraQue": "",
+      "tema": "informativo",
+      "comoAfecta": [
+        "Dirigida a los proveedores de servicios de pago, categoría que comprende a SYS.",
+        "Modifica la información a presentar al BCRA, su formato o su periodicidad."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 15,
+        "motivos": [
+          "dirigida a los proveedores de servicios de pago",
+          "proveedores de servicios de pago",
+          "cuentas de pago",
+          "PSP/PSPCP",
+          "transferencia electrónica de fondos"
+        ],
+        "temas": [
+          "psp",
+          "pagos"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "El Banco Central establece un nuevo régimen informativo contable anual para los proveedores de servicios de pago con un anexo de activos, pasivos y resultados por función desde los ejercicios económicos cerrados a partir del 31 de diciembre de 2026.",
+        "comoAfecta": "SYS debe presentar un anexo contable detallado por función PSP auditado y en formato PDF para los cierres hasta 2027.",
+        "queHacer": "Presentar el anexo contable por función con el informe de auditor externo junto con los estados contables anuales a partir del cierre del ejercicio del 31 de diciembre de 2026.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-18: 60 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-19: no hubo edición.",
+    "BCRA \"A\": 4 nuevas (última leída: A 8527).",
+    "BCRA \"B\": 2 nuevas (última leída: B 13277).",
+    "BCRA \"C\": 5 nuevas (última leída: C 102657).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 1 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}

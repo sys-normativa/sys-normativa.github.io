@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
-    "A": 8523,
-    "B": 13275,
-    "C": 102652
+    "A": 8527,
+    "B": 13277,
+    "C": 102657
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -15,13 +15,14 @@
     "t-rmgcti": "A 8401",
     "t-excbio": "A 8512"
   },
-  "boletinHasta": "2026-12-17",
+  "boletinHasta": "2026-12-18",
   "pendientes": {
     "A": [],
     "B": [],
     "C": []
   },
   "prensaVistas": [
+    "post-112005",
     "post-111984",
     "post-111696",
     "post-111541",
@@ -79,8 +80,8 @@
   ],
   "fallasDesde": {},
   "boletinHoy": {
-    "fecha": "2026-12-18",
-    "normas": 60
+    "fecha": "2026-12-19",
+    "normas": 0
   },
-  "ultimaCorrida": "2026-12-18T12:49:10.043Z"
+  "ultimaCorrida": "2026-12-19T05:12:53.536Z"
 }
