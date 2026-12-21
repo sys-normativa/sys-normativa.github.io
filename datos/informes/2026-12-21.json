@@ -1,0 +1,68 @@
+{
+  "fecha": "2026-12-21",
+  "generado": "21/12/2026 a las 09:48",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Prevención de Ludopatía y Regulación de - Juegos de Azar y Apuestas en Línea",
+      "titulo": "Ley 27834",
+      "asunto": "",
+      "fecha": "21/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261221#:~:text=Ley%2027834",
+      "avisoBO": "95997/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Disposiciones. El Senado y Cámara de Diputados de la Nación Argentina reunidos en Congreso, etc. sancionan con fuerza de Ley: PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA Capítulo I Disposiciones generales Artículo 1°- Objeto. La presente ley regula la publicidad y promoción de sitios y plataformas de juegos de azar y apuestas en línea, a los fines de la prevención y asistencia de la ludopatía en resguardo de la salud pública en adultos, niñas, niños y adolescentes, en todo el territorio de la República Argentina. Artículo 2°- Prohibición. Se prohíbe el acceso de menores de edad a sitios y plataformas de juegos de azar y apuestas en línea.",
+      "paraQue": "",
+      "tema": "psp",
+      "comoAfecta": [
+        "Menciona materias propias de la actividad de SYS: billeteras virtuales/digitales, PSP/PSPCP, retenciones/percepciones.",
+        "Régimen que habilita a SYS a operar como proveedor de servicios de pago. Sus cambios pueden alcanzar el registro, el resguardo de fondos de clientes, la información a clientes y los reportes al BCRA."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [
+        "La presente ley entrará en vigencia a partir del día siguiente al de su publicación en el"
+      ],
+      "dondeNombraASys": "Artículo 11.- Verificación biométrica billeteras virtuales.",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 12,
+        "motivos": [
+          "billeteras virtuales/digitales",
+          "PSP/PSPCP",
+          "retenciones/percepciones",
+          "Ley 25.326 (datos personales)",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "impuestos",
+          "datos",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "La ley establece que los Prestadores de Servicios de Pago que ofrecen billeteras virtuales deben implementar medios para impedir su uso por parte de menores en sitios de juegos de azar y apuestas en línea, utilizando validación biométrica con RENAPER.",
+        "comoAfecta": "SYS debe integrar mecanismos de validación biométrica de identidad y edad conectados al RENAPER para restringir el uso de sus cuentas en plataformas de apuestas en línea por parte de menores de edad.",
+        "queHacer": "Implementar sistemas de validación biométrica con el RENAPER para prohibir el uso de la billetera en sitios de apuestas a menores de edad.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-20: no hubo edición.",
+    "Boletín Oficial del 2026-12-21: 88 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8527).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13277).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102657).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
