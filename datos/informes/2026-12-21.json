@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "generado": "21/12/2026 a las 09:48",
+  "generado": "21/12/2026 a las 21:49",
   "hallazgos": [
     {
       "fuente": "Boletín Oficial",
@@ -49,17 +49,58 @@
         "queHacer": "Implementar sistemas de validación biométrica con el RENAPER para prohibir el uso de la billetera en sitios de apuestas a menores de edad.",
         "modelo": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8528",
+      "asunto": "Régimen Informativo Contable Mensual. Efectivo Mínimo y Aplicación de Recursos (R.I. - E.M. - A.R.). Adecuaciones",
+      "fecha": "21/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8528.pdf",
+      "tipo": "Comunicación normativa",
+      "queCambia": "El BCRA comunica que, a partir de las informaciones correspondientes a enero de 2027, se unificarán los requerimientos informativos vinculados con las posiciones en pesos para todas las entidades financieras, para los cuales se establece una frecuencia de presentación mensual con vencimiento el día 22 del mes siguiente al bajo informe (o día hábil inmediato posterior). En particular, se destacan las siguientes modificaciones: - Eliminación de los requerimientos 4-2 y 4-3. Las entidades financieras del Grupo A y las sucursales o subsidiarias de G-SIB pasarán a presentar los requerimientos 4-4 y 4-5.",
+      "paraQue": "",
+      "tema": "informativo",
+      "comoAfecta": [
+        "No está dirigida a los PSP (destinatarios: entidades financieras), pero trata materias vinculadas a la actividad de SYS.",
+        "Modifica la información a presentar al BCRA, su formato o su periodicidad."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [
+        "…de los citados requerimientos serán las correspondientes al período diciembre de 2026, con vencimiento el 06/01/2027 para el 4-2 y 31/12/2026 con vencimiento el 05/01/2027 para el 4-3."
+      ],
+      "dondeNombraASys": "…ese mes. - Partidas correspondientes a la integración diaria, así como los saldos correspondientes a “Depósitos en pesos en cuentas de los proveedores de servicios de pago que ofrecen cuentas de pago (PSPOCP) en las que se encuentren depositados los fondos de sus clientes”: se presentarán en forma diaria y su…",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 11,
+        "motivos": [
+          "proveedores de servicios de pago",
+          "cuentas de pago",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central adecua los regímenes informativos contables mensuales y de efectivo mínimo para entidades financieras desde enero de 2027.",
+        "comoAfecta": "La norma está dirigida exclusivamente a entidades financieras y no modifica las obligaciones de SYS.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "revisado": [
-    "Boletín Oficial del 2026-12-20: no hubo edición.",
     "Boletín Oficial del 2026-12-21: 88 normas.",
-    "BCRA \"A\": 0 nuevas (última leída: A 8527).",
-    "BCRA \"B\": 0 nuevas (última leída: B 13277).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102657).",
+    "BCRA \"A\": 1 nuevas (última leída: A 8528).",
+    "BCRA \"B\": 1 nuevas (última leída: B 13278).",
+    "BCRA \"C\": 4 nuevas (última leída: C 102661).",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
-    "Prensa del BCRA: 0 noticias nuevas.",
+    "Prensa del BCRA: 3 noticias nuevas.",
     "Resumen con IA: 1 de 1 normas."
   ],
   "errores": [],
