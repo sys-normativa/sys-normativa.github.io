@@ -1,0 +1,118 @@
+{
+  "fecha": "2026-12-24",
+  "generado": "24/12/2026 a las 09:49",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Agencia de Recaudación y Control Aduanero",
+      "titulo": "Resolución General 5941/2026",
+      "asunto": "",
+      "fecha": "24/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261224#:~:text=Resoluci%C3%B3n%20General%205941%2F2026",
+      "avisoBO": "97213/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Establecer un régimen de información a cumplir por los sujetos enumerados en los incisos 19 y 20 del artículo 20 de la Ley Nº 25.246 y sus modificaciones y demás organismos públicos, alcanzados en los términos del artículo 28 de la Ley N° 27.739, a fin de brindar la información referida a las personas humanas que revistan la condición de beneficiarios finales, obrante en sus respectivos ámbitos de actuación. DATOS A SUMINISTRAR",
+      "paraQue": "En una segunda etapa y a fin de mantener la información del mencionado Registro en forma adecuada,",
+      "tema": "impuestos",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (Ley 27.739 (PSP sujetos obligados), Ley 25.246 (lavado de activos), sujetos obligados), sin mencionar expresamente su actividad.",
+        "SYS informa a ARCA los movimientos y saldos de sus clientes y puede actuar como agente de retención o percepción. Sus cambios pueden alcanzar sistemas y vencimientos."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [
+        "Las disposiciones de esta resolución general entrarán en vigencia el día de su publicación en"
+      ],
+      "dondeNombraASys": "Que la Ley N° 27.739 dispuso en su Capítulo III la creación del “Registro Público de Beneficiarios Finales”, a",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 8,
+        "motivos": [
+          "Ley 27.739 (PSP sujetos obligados)",
+          "Ley 25.246 (lavado de activos)",
+          "sujetos obligados",
+          "régimen de información financiera",
+          "emitida por ARCA",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "impuestos",
+          "lavado"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La Agencia de Recaudación y Control Aduanero establece un régimen trimestral de información sobre beneficiarios finales para determinados organismos públicos.",
+        "comoAfecta": "No aplica a SYS porque la norma está dirigida a organismos públicos.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Comisión Nacional de Valores",
+      "titulo": "Resolución General 1184/2026",
+      "asunto": "",
+      "fecha": "24/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261224#:~:text=Resoluci%C3%B3n%20General%201184%2F2026",
+      "avisoBO": "97254/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Sustituir en el artículo 2° de la Sección II del Capítulo II del Título I de las NORMAS (N.T. 2013 y mod.), los siguientes términos definidos: “(…) “Documento de Oferta” significa un Documento de Oferta Preliminar y/o un Documento de Oferta Definitivo. “Oferta Pública de Acciones con Autorización Automática por su Bajo Impacto” significa el régimen de autorización automática previsto en las Secciones IX, XI y XII del Capítulo V del Título II de estas Normas. “Oferta Pública de ON con Autorización Automática por su Bajo Impacto” significa el régimen de autorización automática previsto en las Secciones IX, X y XII del Capítulo V del Título II de estas Normas.",
+      "paraQue": "Asimismo, a fin de que el público inversor cuente con información relevante sobre la capacidad de pago",
+      "tema": "cnv",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (sujetos obligados, activos virtuales (PSAV), entidades financieras), sin mencionar expresamente su actividad.",
+        "Aplica si SYS remunera saldos mediante fondos comunes de inversión u opera con activos virtuales."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [
+        "La presente Resolución General entrará en vigencia a partir del 18 de enero de 2027."
+      ],
+      "dondeNombraASys": "integrarse además mediante valores negociables representados digitalmente o Activos Virtuales, incluyendo",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 3500 del BCRA",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3500.pdf",
+          "detalle": "Circular CAMEX 1 – 333. Disposiciones para la determinación del tipo de cambio de referencia ()"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 6,
+        "motivos": [
+          "sujetos obligados",
+          "activos virtuales (PSAV)",
+          "entidades financieras",
+          "emitida por la CNV",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "cnv",
+          "lavado",
+          "general"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La Comisión Nacional de Valores modifica los regímenes de oferta pública con autorización automática de valores negociables.",
+        "comoAfecta": "No regula la operatoria propia de SYS como billetera virtual.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-23: 88 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-24: 53 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8533).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13278).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102670).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 2 de 2 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
