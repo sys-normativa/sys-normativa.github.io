@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
-    "A": 8529,
+    "A": 8533,
     "B": 13278,
-    "C": 102665
+    "C": 102670
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -22,6 +22,7 @@
     "C": []
   },
   "prensaVistas": [
+    "post-112164",
     "post-112080",
     "post-112058",
     "post-112033",
@@ -50,6 +51,7 @@
   ],
   "fallasAvisadas": [],
   "rentasVistas": [
+    "p=102816",
     "p=102751",
     "p=102746",
     "p=102735",
@@ -86,5 +88,5 @@
     "fecha": "2026-12-23",
     "normas": 88
   },
-  "ultimaCorrida": "2026-12-23T12:49:20.480Z"
+  "ultimaCorrida": "2026-12-24T00:48:38.182Z"
 }

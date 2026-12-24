@@ -1,17 +1,56 @@
 {
   "fecha": "2026-12-23",
-  "generado": "23/12/2026 a las 09:49",
-  "hallazgos": [],
+  "generado": "23/12/2026 a las 21:48",
+  "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8532",
+      "asunto": "Régimen Informativo Contable Mensual. Desfases de plazos contractuales (R.I. - D.P.C).",
+      "fecha": "23/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8532.pdf",
+      "tipo": "Comunicación normativa",
+      "queCambia": "El BCRA se modifica la frecuencia de trimestral a mensual de la información de la Sección 2. “Desfases de plazos contractuales” del Punto 9 “Herramientas de Seguimiento del Riesgo de Liquidez”. La citada adecuación tendrá vigencia a partir de las informaciones correspondientes a enero de 2027. En forma excepcional, el vencimiento correspondiente a la primera presentación mensual operará junto con el establecido para las informaciones de febrero de 2027, es decir el 22/3/2027. Asimismo, se aclara que el presente régimen queda alcanzado por el punto 2. “Gastos de reprocesamiento de la información” de la Sección 1. del texto ordenado de Presentación de informaciones al BCRA.",
+      "paraQue": "",
+      "tema": "informativo",
+      "comoAfecta": [
+        "No está dirigida a los PSP (destinatarios: entidades financieras), pero trata materias vinculadas a la actividad de SYS.",
+        "Modifica la información a presentar al BCRA, su formato o su periodicidad."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 4,
+        "motivos": [
+          "transferencias inmediatas",
+          "entidades financieras"
+        ],
+        "temas": [
+          "pagos",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central modificó la frecuencia de presentación del régimen informativo contable mensual sobre desfases de plazos contractuales para las entidades financieras.",
+        "comoAfecta": "No afecta a SYS por estar dirigida exclusivamente a entidades financieras.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
   "revisado": [
-    "Boletín Oficial del 2026-12-22: 84 normas (día anterior, vuelto a mirar por si quedó algo).",
     "Boletín Oficial del 2026-12-23: 88 normas.",
-    "BCRA \"A\": 0 nuevas (última leída: A 8529).",
+    "BCRA \"A\": 4 nuevas (última leída: A 8533).",
     "BCRA \"B\": 0 nuevas (última leída: B 13278).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102665).",
+    "BCRA \"C\": 5 nuevas (última leída: C 102670).",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
-    "Rentas Córdoba: 0 normas nuevas.",
-    "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: no hubo normas para resumir."
+    "Rentas Córdoba: 1 normas nuevas.",
+    "Prensa del BCRA: 1 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
   ],
   "errores": [],
   "demoras": [],
