@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-24",
-  "generado": "24/12/2026 a las 09:49",
+  "generado": "24/12/2026 a las 21:48",
   "hallazgos": [
     {
       "fuente": "Boletín Oficial",
@@ -102,15 +102,14 @@
     }
   ],
   "revisado": [
-    "Boletín Oficial del 2026-12-23: 88 normas (día anterior, vuelto a mirar por si quedó algo).",
     "Boletín Oficial del 2026-12-24: 53 normas.",
     "BCRA \"A\": 0 nuevas (última leída: A 8533).",
     "BCRA \"B\": 0 nuevas (última leída: B 13278).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102670).",
+    "BCRA \"C\": 4 nuevas (última leída: C 102674).",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: 2 de 2 normas."
+    "Resumen con IA: no hubo normas para resumir."
   ],
   "errores": [],
   "demoras": [],
