@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
-    "A": 8533,
-    "B": 13278,
-    "C": 102674
+    "A": 8536,
+    "B": 13279,
+    "C": 102679
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -13,7 +13,7 @@
     "t-pusf": "A 8523",
     "t-rmrtsd": "A 7783",
     "t-rmgcti": "A 8401",
-    "t-excbio": "A 8512"
+    "t-excbio": "A 8531"
   },
   "boletinHasta": "2026-12-27",
   "pendientes": {
@@ -88,5 +88,5 @@
     "fecha": "2026-12-28",
     "normas": 38
   },
-  "ultimaCorrida": "2026-12-28T12:48:57.032Z"
+  "ultimaCorrida": "2026-12-29T00:48:52.561Z"
 }
