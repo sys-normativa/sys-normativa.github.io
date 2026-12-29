@@ -1,0 +1,63 @@
+{
+  "fecha": "2026-12-29",
+  "generado": "29/12/2026 a las 09:49",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Ministerio de Economía",
+      "titulo": "Resolución 2274/2026",
+      "asunto": "",
+      "fecha": "29/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261229#:~:text=Resoluci%C3%B3n%202274%2F2026",
+      "avisoBO": "97993/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "A los efectos de lo dispuesto en el artículo 2°, inciso 2, de la Ley de Ciudadanía N° 346, se entenderá como inversión relevante a cualquiera de las siguientes modalidades de inversión, cuyo cumplimiento deberá ser acreditado individualmente por cada solicitante, sin perjuicio de las circunstancias previstas en el artículo 3°: a) aporte no reembolsable individual de quinientos mil dólares estadounidenses (USD 500.000) al Tesoro Nacional, realizado mediante los mecanismos específicos que se habilitarán a tal efecto; b) suscripción e integración individual de un título de deuda pública nacional denominado en dólares estadounidenses, emitido específicamente para el Programa de Ciudadanía por…",
+      "paraQue": "En tal sentido, corresponde establecer condiciones de inversión personales para quienes acrediten los",
+      "tema": "cnv",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (activos virtuales (PSAV)), sin mencionar expresamente su actividad.",
+        "Aplica si SYS remunera saldos mediante fondos comunes de inversión u opera con activos virtuales."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [
+        "La presente resolución entrará en vigencia a partir del día siguiente al de su publicación en el"
+      ],
+      "dondeNombraASys": "los pagos o transferencias realizados mediante criptoactivos, monedas digitales, activos virtuales ni ningún otro",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "descartada",
+        "puntaje": 4,
+        "motivos": [
+          "activos virtuales (PSAV)",
+          "emitida por Economía",
+          "la IA no ve impacto para SYS"
+        ],
+        "temas": [
+          "cnv",
+          "general"
+        ],
+        "fuerte": false
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Ministerio de Economía establece las modalidades de inversión relevante para acceder a la ciudadanía por inversión.",
+        "comoAfecta": "La norma regula un trámite de ciudadanía y no modifica la operatoria de SYS como billetera.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-28: 38 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-29: 76 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8536).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13279).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102679).",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
