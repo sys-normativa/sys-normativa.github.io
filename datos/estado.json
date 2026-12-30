@@ -2,7 +2,7 @@
   "ultimaComunicacion": {
     "A": 8537,
     "B": 13279,
-    "C": 102686
+    "C": 102688
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -19,7 +19,12 @@
   "pendientes": {
     "A": [],
     "B": [],
-    "C": []
+    "C": [
+      {
+        "numero": 102687,
+        "desde": "2026-12-30"
+      }
+    ]
   },
   "prensaVistas": [
     "post-112164",
@@ -88,5 +93,5 @@
     "fecha": "2026-12-30",
     "normas": 66
   },
-  "ultimaCorrida": "2026-12-30T12:49:17.179Z"
+  "ultimaCorrida": "2026-12-30T15:20:38.176Z"
 }
