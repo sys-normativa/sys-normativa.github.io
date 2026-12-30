@@ -1,8 +1,8 @@
 {
   "ultimaComunicacion": {
-    "A": 8536,
+    "A": 8537,
     "B": 13279,
-    "C": 102679
+    "C": 102686
   },
   "textosOrdenados": {
     "t-snp-psp": "A 8518",
@@ -88,5 +88,5 @@
     "fecha": "2026-12-29",
     "normas": 76
   },
-  "ultimaCorrida": "2026-12-29T12:49:10.187Z"
+  "ultimaCorrida": "2026-12-30T00:48:30.506Z"
 }

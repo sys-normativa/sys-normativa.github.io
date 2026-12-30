@@ -1,7 +1,55 @@
 {
   "fecha": "2026-12-29",
-  "generado": "29/12/2026 a las 09:49",
+  "generado": "29/12/2026 a las 21:48",
   "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8537",
+      "asunto": "R.I. sobre Información Contable. Adecuaciones",
+      "fecha": "29/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8537.pdf",
+      "tipo": "Comunicación normativa",
+      "queCambia": "El BCRA envía el TO de la Sección 82 de “Presentación de informaciones al Banco Central” relacionadas con las disposiciones difundidas mediante la Comunicación A 8525. En tal sentido se destacan las siguientes modificaciones: - Renumeración del punto 82.1. Estados Contables e Información complementaria sobre actividades. - Incorporación del punto 82.2. Anexo Específico por Función con vigencia desde el 31/12/26 inclusive hasta el 30/12/27.",
+      "paraQue": "",
+      "tema": "informativo",
+      "comoAfecta": [
+        "Dirigida a los proveedores de servicios de pago, categoría que comprende a SYS.",
+        "Modifica la información a presentar al BCRA, su formato o su periodicidad."
+      ],
+      "queHacer": "Evaluar las adecuaciones requeridas y sus plazos.",
+      "fechasClave": [
+        "Anexo Específico por Función con vigencia desde el 31/12/26 inclusive hasta el 30/12/27."
+      ],
+      "dondeNombraASys": "",
+      "relacionadas": [
+        {
+          "texto": "Comunicación \"A\" 8525",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8525.pdf",
+          "detalle": "RI sobre Información Contable. Adecuaciones (18/12/2026)"
+        }
+      ],
+      "evaluacion": {
+        "nivel": "alta",
+        "puntaje": 9,
+        "motivos": [
+          "dirigida a los proveedores de servicios de pago",
+          "proveedores de servicios de pago",
+          "PSP/PSPCP"
+        ],
+        "temas": [
+          "psp"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "aplica",
+        "queCambia": "El Banco Central actualiza el régimen informativo sobre información contable de los proveedores de servicios de pago e incorpora un anexo específico por función.",
+        "comoAfecta": "SYS debe adecuar la presentación de sus estados contables e información complementaria ante el Banco Central según el nuevo texto ordenado.",
+        "queHacer": "Presentar los archivos contables y el anexo específico por función a través del Servicio de Transferencia de archivos MFT en los plazos establecidos por el régimen.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
     {
       "fuente": "Boletín Oficial",
       "emisor": "Ministerio de Economía",
@@ -47,11 +95,10 @@
     }
   ],
   "revisado": [
-    "Boletín Oficial del 2026-12-28: 38 normas (día anterior, vuelto a mirar por si quedó algo).",
     "Boletín Oficial del 2026-12-29: 76 normas.",
-    "BCRA \"A\": 0 nuevas (última leída: A 8536).",
+    "BCRA \"A\": 1 nuevas (última leída: A 8537).",
     "BCRA \"B\": 0 nuevas (última leída: B 13279).",
-    "BCRA \"C\": 0 nuevas (última leída: C 102679).",
+    "BCRA \"C\": 7 nuevas (última leída: C 102686).",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
     "Prensa del BCRA: 0 noticias nuevas.",
