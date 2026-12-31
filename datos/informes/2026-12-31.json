@@ -1,0 +1,60 @@
+{
+  "fecha": "2026-12-31",
+  "generado": "31/12/2026 a las 09:49",
+  "hallazgos": [
+    {
+      "fuente": "Boletín Oficial",
+      "emisor": "Unidad de Información Financiera",
+      "titulo": "Resolución 197/2026",
+      "asunto": "",
+      "fecha": "31/12/2026",
+      "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261231#:~:text=Resoluci%C3%B3n%20197%2F2026",
+      "avisoBO": "98665/26",
+      "tipo": "Publicada en el Boletín Oficial",
+      "queCambia": "Sustitúyase el artículo 1° de la Resolución UIF N° 2/2023, por el siguiente: “ARTÍCULO 1°.- Objeto. La presente resolución tiene por objeto establecer los requisitos mínimos para la identificación, evaluación, monitoreo, administración y mitigación de los riesgos de lavado de activos,financiación del terrorismo y el financiamiento de la proliferación de armas de destrucción masiva (LA/FT/FP) que los Sujetos Obligados incluidos en el artículo 20 inciso 4 de la Ley N° 25.246 y modificatorias deberán adoptar y aplicar, de acuerdo con sus políticas, procedimientos y controles, a los fines de evitar el riesgo de ser utilizados por terceros con objetivos criminales de LA/FT/FP.”",
+      "paraQue": "A fin de asegurar un tratamiento uniforme, resulta pertinente prever la aplicación de las nuevas disposiciones",
+      "tema": "lavado",
+      "comoAfecta": [
+        "Trata materias vinculadas a SYS (Ley 25.246 (lavado de activos), sujetos obligados), sin mencionar expresamente su actividad.",
+        "SYS es sujeto obligado ante la UIF desde la Ley 27.739 (identificación de clientes, monitoreo y reporte de operaciones sospechosas). Sus cambios pueden requerir ajustes en el alta de clientes o en el monitoreo."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 5,
+        "motivos": [
+          "Ley 25.246 (lavado de activos)",
+          "sujetos obligados",
+          "emitida por la UIF"
+        ],
+        "temas": [
+          "lavado"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "La UIF modifica los requisitos y procedimientos de prevención de lavado de activos aplicables exclusivamente a las empresas de transporte de caudales.",
+        "comoAfecta": "SYS es una billetera virtual PSPCP y no una empresa de transporte de caudales.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
+  "revisado": [
+    "Boletín Oficial del 2026-12-30: 66 normas (día anterior, vuelto a mirar por si quedó algo).",
+    "Boletín Oficial del 2026-12-31: 129 normas.",
+    "BCRA \"A\": 0 nuevas (última leída: A 8539).",
+    "BCRA \"B\": 0 nuevas (última leída: B 13280).",
+    "BCRA \"C\": 0 nuevas (última leída: C 102696); se siguen buscando C 102687, salteadas.",
+    "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
+    "Rentas Córdoba: 0 normas nuevas.",
+    "Prensa del BCRA: 0 noticias nuevas.",
+    "Resumen con IA: 1 de 1 normas."
+  ],
+  "errores": [],
+  "demoras": [],
+  "enCurso": []
+}
