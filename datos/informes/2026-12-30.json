@@ -1,16 +1,105 @@
 {
   "fecha": "2026-12-30",
-  "generado": "30/12/2026 a las 12:20",
-  "hallazgos": [],
+  "generado": "30/12/2026 a las 21:48",
+  "hallazgos": [
+    {
+      "fuente": "BCRA",
+      "emisor": "Banco Central (BCRA)",
+      "titulo": "Comunicación \"A\" 8538",
+      "asunto": "Registro de Derechos de Cobro. Texto ordenado. Principios para las Infraestructuras del Mercado Financiero. Actualización.",
+      "fecha": "30/12/2026",
+      "url": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8538.pdf",
+      "tipo": "Actualización del texto ordenado",
+      "queCambia": "1. Aprobar las disposiciones para la creación y funcionamiento de una infraestructura para el Registro de Derechos de Cobro contenidas en el Anexo que forma parte de esta comunicación. 2. Incorporar a la nómina de infraestructuras del mercado financiero de importancia sistémica prevista en la Sección 5. del texto ordenado sobre Principios para las Infraestructuras del Mercado Financiero, al Registro de Derechos de Cobro regulado en el punto 1. 3.",
+      "paraQue": "",
+      "tema": "pagos",
+      "comoAfecta": [
+        "No está dirigida a los PSP (destinatarios: entidades financieras, fiduciarios de fideicomisos financieros comprendidos en la ley de en- tidades financieras, empresas no financieras emisoras de tarjetas de crédito, empresas no financieras emisoras de tarjetas de compra y 5 más), pero trata materias vinculadas a la actividad de SYS.",
+        "Alcanza la operatoria de pagos de SYS: envío, acreditación y rechazo de pagos con QR y transferencias. Puede requerir cambios en el producto o en la integración con entidades y redes."
+      ],
+      "queHacer": "Evaluar su aplicabilidad a SYS.",
+      "fechasClave": [
+        "…contemplada en el punto 1 a Compensadora Electrónica SA (COELSA), sujeto al cumplimiento, en un plazo de 90 (noventa) días contados desde la fecha de esta comunicación, de los requisitos previstos en la Sección 2.",
+        "Establecer, con vigencia a partir del 01/04/27, que, cuando se ofrezcan modalidades de acreditación anticipada de fondos respecto del plazo de liquidación aplicable a la operación – conforme al punto 7.2."
+      ],
+      "dondeNombraASys": "La persona jurídica que esté alcanzada por las causales del punto 1.3. del TO sobre Proveedores de Servicios de Pago. 2.3.2.",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 11,
+        "motivos": [
+          "proveedores de servicios de pago",
+          "sistema nacional de pagos",
+          "agregadores / adquirentes",
+          "entidades financieras"
+        ],
+        "temas": [
+          "psp",
+          "pagos",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central crea el Registro de Derechos de Cobro (RDC) para operaciones con tarjetas de crédito y fija requisitos de transparencia para la acreditación anticipada de fondos.",
+        "comoAfecta": "SYS no emite tarjetas de crédito ni opera como adquirente de tarjetas.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "fuente": "BCRA — prensa",
+      "emisor": "Banco Central (BCRA) — comunicado de prensa",
+      "titulo": "Objetivos y Planes 2027",
+      "asunto": "",
+      "fecha": "30/12/2026",
+      "url": "https://www.bcra.gob.ar/noticias/objetivos-y-planes-2027/",
+      "tipo": "Anuncio de prensa (no es una norma)",
+      "queCambia": "El Directorio del BCRA aprobó, como indica el artículo 42 de la Carta Orgánica, sus lineamientos anuales del desarrollo de las políticas monetaria, financiera, crediticia y cambiaria.",
+      "paraQue": "",
+      "tema": "pagos",
+      "comoAfecta": [
+        "Anuncio del BCRA, sin carácter normativo. Puede anticipar una comunicación futura, que se informará al publicarse.",
+        "Alcanza la operatoria de pagos de SYS: envío, acreditación y rechazo de pagos con QR y transferencias. Puede requerir cambios en el producto o en la integración con entidades y redes."
+      ],
+      "queHacer": "Seguimiento: evaluar si corresponde anticipar adecuaciones.",
+      "fechasClave": [
+        "…a las Normas Contables Profesionales Argentinas Vigentes, conforme lo establece su Carta Orgánica, a partir del ejercicio que finaliza el 31 de diciembre de 2026 (emitidos en el segundo trimestre de 2027)."
+      ],
+      "dondeNombraASys": "",
+      "relacionadas": [],
+      "evaluacion": {
+        "nivel": "revisar",
+        "puntaje": 6,
+        "motivos": [
+          "transferencias inmediatas",
+          "fraude / seguridad en pagos",
+          "entidades financieras"
+        ],
+        "temas": [
+          "pagos",
+          "tecnologia",
+          "general"
+        ],
+        "fuerte": true
+      },
+      "resumenIa": {
+        "veredicto": "no_aplica",
+        "queCambia": "El Banco Central publica sus lineamientos de política monetaria, financiera y de pagos para el año 2027.",
+        "comoAfecta": "Es un comunicado institucional sin normas operativas obligatorias para SYS.",
+        "modelo": "gemini-3.5-flash-lite"
+      }
+    }
+  ],
   "revisado": [
     "Boletín Oficial del 2026-12-30: 66 normas.",
-    "BCRA \"A\": 0 nuevas (última leída: A 8537).",
-    "BCRA \"B\": 0 nuevas (última leída: B 13279).",
-    "BCRA \"C\": 1 nuevas (última leída: C 102688); se siguen buscando C 102687, salteadas.",
+    "BCRA \"A\": 2 nuevas (última leída: A 8539).",
+    "BCRA \"B\": 1 nuevas (última leída: B 13280).",
+    "BCRA \"C\": 8 nuevas (última leída: C 102696); se siguen buscando C 102687, salteadas.",
     "Textos ordenados del BCRA: 9 temas, 0 cambiaron.",
     "Rentas Córdoba: 0 normas nuevas.",
-    "Prensa del BCRA: 0 noticias nuevas.",
-    "Resumen con IA: no hubo normas para resumir."
+    "Prensa del BCRA: 2 noticias nuevas.",
+    "Resumen con IA: 2 de 2 normas."
   ],
   "errores": [],
   "demoras": [],
